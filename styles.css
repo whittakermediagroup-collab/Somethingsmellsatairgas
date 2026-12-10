@@ -393,3 +393,46 @@ h1, h2, h3, p, dl, dd, figure, blockquote { margin: 0; }
   .sheet-2 { margin-top: 3.25rem; }
   .sheet a { padding: .5rem; }
 }
+
+/* ---------- Worker videos ---------- */
+.voices { background: var(--ink); color: var(--white); padding: 3.5rem 0 4rem; }
+.voices-head { display: grid; gap: 1.5rem; margin-bottom: 2.5rem; }
+.voices-head h2 {
+  font-family: var(--sans); font-stretch: 62%; font-weight: 900; text-transform: uppercase;
+  font-size: clamp(3.4rem, 17vw, 7.5rem); line-height: .86; letter-spacing: -.005em;
+}
+.voices-head h2::before { content: ""; display: block; width: 4.5rem; height: 6px; background: var(--orange); margin-bottom: 1.1rem; }
+.voices-lead {
+  font-family: var(--serif); font-weight: 500; letter-spacing: -.01em;
+  font-size: clamp(1.4rem, 5vw, 1.9rem); line-height: 1.18; color: var(--white); text-wrap: pretty; max-width: 30rem;
+}
+.voices-note {
+  margin-top: 1rem; padding-left: .8rem; border-left: 3px solid var(--orange);
+  font-family: var(--sans); font-stretch: 92%; font-size: .9rem; line-height: 1.4; color: #B9CDD0;
+}
+.voices-grid { display: grid; gap: 2.25rem; grid-template-columns: minmax(0, 1fr); }
+.vcard { margin: 0; min-width: 0; }
+.vframe { background: #000; aspect-ratio: 16 / 9; border-top: 4px solid var(--orange); }
+.vframe video { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; }
+.vcard figcaption { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); gap: .5rem; padding-top: .85rem; }
+.vnum {
+  font-family: var(--sans); font-stretch: 62%; font-weight: 900; font-size: 1.9rem; line-height: .9; color: var(--orange);
+}
+.vtext { display: grid; gap: .3rem; }
+.vtext strong {
+  font-family: var(--sans); font-stretch: 85%; font-weight: 800; text-transform: uppercase;
+  letter-spacing: .07em; font-size: .8rem; line-height: 1.25; color: var(--white);
+}
+.vtext span { font-size: 1.05rem; line-height: 1.35; color: #D6E3E5; }
+
+@media (min-width: 760px) {
+  .voices-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 1.75rem; }
+  .voices-head { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: end; gap: 3rem; }
+}
+@media (min-width: 1000px) {
+  .voices { padding: 6rem 0 6.5rem; }
+  .voices-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 3rem 2rem; }
+  .vcard { grid-column: span 2; }
+  .vcard:nth-child(n+4) { grid-column: span 3; }
+  .voices-head { margin-bottom: 3.5rem; }
+}
