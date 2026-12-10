@@ -2,7 +2,7 @@
 
 First-draft campaign site for Teamsters Local 14, built as a single static page for GitHub Pages and the domain **somethingsmellsatairgas.com**.
 
-This page is meant for geofenced ads aimed at Airgas corporate offices and facilities. There is no petition or public call to action. This is v2 (v1 is kept in `../somethingsmellsatairgas-site-v1/`). Counsel should review the copy before the site goes live.
+This page is meant for geofenced ads aimed at Airgas corporate offices and facilities. The closing section includes the workers' signed petition to upper management. There is no public call to action. This is v2 (v1 is kept in `../somethingsmellsatairgas-site-v1/`). Counsel should review the copy before the site goes live.
 
 ## Local preview
 

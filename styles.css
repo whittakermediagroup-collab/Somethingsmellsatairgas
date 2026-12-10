@@ -303,3 +303,93 @@ h1, h2, h3, p, dl, dd, figure, blockquote { margin: 0; }
   .charge p { max-width: 40rem; }
   .foot { padding: 3.5rem 0 4rem; }
 }
+
+/* ---------- Signed petition (inside closing message section) ---------- */
+.petition {
+  margin-top: 3.5rem; padding-top: 2.75rem;
+  border-top: 1px solid rgba(208, 208, 206, .38);
+  display: grid; gap: 2.75rem;
+}
+.petition-kicker {
+  font-family: var(--sans); font-stretch: 85%; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .09em; font-size: .8rem; color: var(--orange);
+}
+.petition-lead {
+  margin-top: .9rem;
+  font-family: var(--serif); font-weight: 500; letter-spacing: -.01em;
+  font-size: clamp(1.7rem, 6vw, 2.35rem); line-height: 1.12; color: var(--white);
+  text-wrap: pretty;
+}
+.petition-doc { margin-top: 2rem; padding-left: 1rem; border-left: 3px solid var(--orange); }
+.petition-title {
+  font-family: var(--sans); font-stretch: 82%; font-weight: 700;
+  font-size: 1.15rem; line-height: 1.25; color: var(--white);
+}
+.petition-addr {
+  margin-top: .35rem; font-family: var(--sans); font-stretch: 95%;
+  font-size: .9rem; color: #B9CDD0;
+}
+.petition-reqhead {
+  margin-top: 2rem; font-family: var(--sans); font-stretch: 90%; font-weight: 600;
+  font-size: 1rem; color: #E4EEF0;
+}
+.petition-reqs {
+  list-style: none; margin: .75rem 0 0; padding: 0; counter-reset: req;
+  border-top: 1px solid rgba(208, 208, 206, .32);
+}
+.petition-reqs li {
+  counter-increment: req;
+  display: grid; grid-template-columns: 2.1rem 1fr; gap: .5rem;
+  padding: .8rem 0; border-bottom: 1px solid rgba(208, 208, 206, .32);
+  font-family: var(--serif); font-size: 1.12rem; line-height: 1.35; color: var(--white);
+}
+.petition-reqs li::before {
+  content: counter(req, decimal-leading-zero);
+  font-family: var(--sans); font-stretch: 75%; font-weight: 800;
+  font-size: .85rem; letter-spacing: .04em; color: var(--orange);
+  padding-top: .28rem;
+}
+.petition-pdf { margin-top: 1.75rem; }
+.petition-pdf a {
+  display: inline-block; padding: .85rem 1.25rem;
+  background: var(--orange); color: var(--ink); text-decoration: none;
+  font-family: var(--sans); font-stretch: 85%; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .06em; font-size: .85rem;
+  border: 2px solid var(--orange);
+}
+.petition-pdf a:hover, .petition-pdf a:focus-visible { background: transparent; color: var(--orange); }
+.petition-pdf a:focus-visible, .sheet a:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+
+.petition-pages {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1rem;
+  align-items: start;
+}
+.sheet { margin: 0; }
+.sheet a {
+  display: block; background: var(--white); padding: .35rem;
+  box-shadow: 0 22px 44px -18px rgba(0, 0, 0, .55), 0 2px 6px rgba(0, 0, 0, .18);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.sheet img { width: 100%; height: auto; }
+.sheet a:hover { transform: translateY(-4px); box-shadow: 0 30px 50px -18px rgba(0, 0, 0, .6), 0 2px 6px rgba(0, 0, 0, .18); }
+.sheet figcaption {
+  margin-top: .8rem; display: flex; justify-content: space-between; align-items: baseline; gap: .5rem;
+  font-family: var(--sans); font-stretch: 85%; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; color: var(--white);
+}
+.sheet-hint { font-weight: 500; letter-spacing: .04em; color: #B9CDD0; text-transform: none; font-stretch: 95%; }
+
+@media (min-width: 600px) {
+  .petition-pages { gap: 1.75rem; }
+}
+
+@media (min-width: 1000px) {
+  .petition {
+    margin-top: 5.5rem; padding-top: 4rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 5rem; align-items: start;
+  }
+  .petition-lead { font-size: 2.6rem; }
+  .petition-pages { gap: 2.25rem; padding-top: .4rem; }
+  .sheet-2 { margin-top: 3.25rem; }
+  .sheet a { padding: .5rem; }
+}
